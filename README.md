@@ -18,7 +18,7 @@ A self-adaptive financial fraud intelligence platform with online machine learni
 
 *Recorded from the running application at twice its normal speed: fraud tactics change, both models degrade, FraudFlux confirms the drift, tests new models and wins back part of the lost quality. The frozen model does not. ([MP4](docs/media/demo.mp4))*
 
-> **Status:** the demo needs no server; it goes live once GitHub Pages is switched on. The hosted API is optional and not deployed yet ([guide](docs/deployment_guide.md#2-api-and-database)).
+> **Status:** the demo is live and needs no server. The hosted API is optional and not deployed yet ([guide](docs/deployment_guide.md#2-api-and-database)).
 
 > FraudFlux is a research and portfolio prototype, not a certified banking transaction processor. Drift results use simulated payments, and all amounts are simulated estimates.
 

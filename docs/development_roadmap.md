@@ -14,7 +14,7 @@
 | 8 | Dashboard with in-browser engine | Done |
 | 9 | CI, security scans, deployment workflows | Done |
 | 10 | Documentation and technical report | Done |
-| 11 | Public website | Ready to deploy: https://milangoswami62.github.io/FraudFlux/ once Pages is switched on |
+| 11 | Public website | Done: https://milangoswami62.github.io/FraudFlux/ |
 | 12 | Public API and database | Needs the owner's Render and database accounts |
 
 ## Next
