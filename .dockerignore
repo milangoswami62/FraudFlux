@@ -1,0 +1,9 @@
+*
+!backend
+!fraudflux
+!migrations
+!alembic.ini
+!artifacts/champion
+**/__pycache__
+**/*.pyc
+.env*

@@ -1,0 +1,3 @@
+blank_issues_enabled: true
+contact_links:
+  - { name: Security problem, url: "https://github.com/milangoswami62/FraudFlux/security/advisories/new", about: Please report vulnerabilities privately }

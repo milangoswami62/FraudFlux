@@ -1,0 +1,19 @@
+# Render blueprint. Every resource uses the free plan; no paid service is declared.
+# Setup: docs/deployment_guide.md
+services:
+  - type: web
+    name: fraudflux-api
+    runtime: docker
+    plan: free
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
+    autoDeployTrigger: off  # deployed by .github/workflows/deploy-backend.yml after tests pass
+    envVars:
+      - { key: FRAUDFLUX_ENVIRONMENT, value: production }
+      - { key: FRAUDFLUX_TRUST_PROXY, value: "true" }
+      - { key: FRAUDFLUX_DATABASE_URL, sync: false }  # Supabase or Neon connection string
+      - { key: FRAUDFLUX_ADMIN_API_KEY, generateValue: true }
+      - { key: FRAUDFLUX_CORS_ORIGINS, value: https://milangoswami62.github.io }
+      - { key: FRAUDFLUX_GITHUB_REPOSITORY, value: milangoswami62/FraudFlux }
+      - { key: FRAUDFLUX_GITHUB_TOKEN, sync: false }  # optional: enables POST /models/retrain
